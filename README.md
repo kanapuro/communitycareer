@@ -1,6 +1,6 @@
 > **Archived, no longer maintained**
 >
-> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. i haven't tested it on the latest game patches.
+> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. it probably won't work on newer versions of The Sims 4.
 
 # Community Career 1.2
 
@@ -15,7 +15,7 @@ the shift is from 1 to 2 pm every day, weekends included.
 
 [kanapuro_communitycareer_1.2.package](original/kanapuro_communitycareer_1.2.package)
 
-put the `.package` file in your Sims 4 Mods folder. i haven't checked it on newer patches.
+put the `.package` file in your Sims 4 Mods folder.
 
 ## notes / tou
 
