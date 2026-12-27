@@ -1,3 +1,7 @@
+> **Archived, no longer maintained**
+>
+> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. i haven't tested it on the latest game patches.
+
 # Community Career 1.2
 
 Created 2/16/2025 · **NEW as of 2/16/2025**<br>
