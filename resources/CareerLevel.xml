@@ -1,0 +1,441 @@
+<?xml version="1.0"?>
+<I c="CareerLevel" s="3430638145" i="career_level" m="careers.career_tuning" n="kanapuro_basiccareers_YDNFBBC7ST2">
+  <T n="performance_stat">3343221634</T>
+  <V n="pay_type" t="simoleons_per_hour">
+    <T n="simoleons_per_hour">500</T>
+  </V>
+  <U n="performance_metrics">
+    <T n="base_performance">60</T>
+    <L n="tested_metrics">
+      <U>
+        <T n="performance_mod">-12</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>12840</T>
+                    <T>12848</T>
+                    <T>27320</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">10</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>12830</T>
+                    <T>12836</T>
+                    <T>12838</T>
+                    <T>12839</T>
+                    <T>12841</T>
+                    <T>12845</T>
+                    <T>12851</T>
+                    <T>27107</T>
+                    <T>12839</T>
+                    <T>12831</T>
+                    <T>27321</T>
+                    <T>12829</T>
+                    <T>12855</T>
+                    <T>12835</T>
+                    <T>12853</T>
+                    <T>27154</T>
+                    <T>12857</T>
+                    <T>12858</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">20</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>12814</T>
+                    <T>12852</T>
+                    <T>12850</T>
+                    <T>12846</T>
+                    <T>12834</T>
+                    <T>12844</T>
+                    <T>12854</T>
+                    <T>12843</T>
+                    <T>37939</T>
+                    <T>12846</T>
+                    <T>12840</T>
+                    <T>27320</T>
+                    <T>12827</T>
+                    <T>27323</T>
+                    <T>12848</T>
+                    <T>12842</T>
+                    <T>12832</T>
+                    <T>27155</T>
+                    <T>12856</T>
+                    <T>12847</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">10</T>
+        <L n="tests">
+          <L>
+            <V t="trait">
+              <U n="trait">
+                <T n="apply_thresholds_on_individual_basis">False</T>
+                <L n="whitelist_traits">
+                  <T>283144</T>
+                </L>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">30</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>219082</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">3</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>122957</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">5</T>
+        <L n="tests">
+          <L>
+            <V t="bucks_perks_test">
+              <U n="bucks_perks_test">
+                <T n="bucks_perk">124106</T>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">60</T>
+        <L n="tests">
+          <L>
+            <V t="bucks_perks_test">
+              <U n="bucks_perks_test">
+                <T n="bucks_perk">193735</T>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">60</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>196719</T>
+                    <T>196740</T>
+                    <T>196741</T>
+                    <T>196742</T>
+                    <T>196743</T>
+                    <T>196744</T>
+                    <T>196745</T>
+                    <T>196746</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">10</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>205007</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">8</T>
+        <L n="tests">
+          <L>
+            <V t="trait">
+              <U n="trait">
+                <L n="whitelist_traits">
+                  <T>251970</T>
+                </L>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">3</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>246571</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">-3</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>246521</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">6</T>
+        <L n="tests">
+          <L>
+            <V t="trait">
+              <U n="trait">
+                <L n="whitelist_traits">
+                  <T>245828</T>
+                </L>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">3</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>246393</T>
+                    <T>246398</T>
+                    <T>246397</T>
+                    <T>246396</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+      <U>
+        <T n="performance_mod">3</T>
+        <L n="tests">
+          <L>
+            <V t="buff">
+              <U n="buff">
+                <V n="whitelist" t="enabled">
+                  <L n="enabled">
+                    <T>250757</T>
+                    <T>251258</T>
+                  </L>
+                </V>
+              </U>
+            </V>
+          </L>
+        </L>
+      </U>
+    </L>
+    <T n="daily_assignment_performance">30</T>
+    <T n="missed_work_penalty">15</T>
+    <L n="mood_metrics" />
+    <T n="performance_per_completed_goal">0</T>
+  </U>
+  <U n="work_schedule">
+    <L n="schedule_entries">
+      <U>
+        <U n="days_available">
+          <T n="0 SUNDAY">True</T>
+          <T n="1 MONDAY">True</T>
+          <T n="2 TUESDAY">True</T>
+          <T n="3 WEDNESDAY">True</T>
+          <T n="4 THURSDAY">True</T>
+          <T n="5 FRIDAY">True</T>
+          <T n="6 SATURDAY">True</T>
+        </U>
+        <T n="duration">1</T>
+        <U n="start_time">
+          <T n="hour">13</T>
+        </U>
+      </U>
+    </L>
+  </U>
+  <U n="wakeup_time">
+    <T n="hour">11</T>
+    <T n="minute">0</T>
+  </U>
+  <L n="end_of_day_loot">
+    <T>163484</T>
+  </L>
+  <L n="loot_on_join">
+    <T>99354</T>
+  </L>
+  <L n="loot_on_quit">
+    <T>250232</T>
+    <T>245770</T>
+    <T>254109</T>
+  </L>
+  <V n="promotion_audio_sting" t="enabled">
+    <U n="enabled">
+      <T n="audio">39b2aa4a:00000000:c16f7f8c8e553337</T>
+    </U>
+  </V>
+  <T n="pto_per_day">0.2</T>
+  <L n="simolean_trait_bonus">
+    <U>
+      <T n="bonus">10</T>
+      <T n="trait">27082</T>
+    </U>
+    <U>
+      <T n="bonus">100</T>
+      <T n="trait">196731</T>
+    </U>
+    <U>
+      <T n="bonus">40</T>
+      <T n="trait">234944</T>
+    </U>
+  </L>
+  <V n="tones" t="enabled">
+    <U n="enabled">
+      <L n="default_action_list">
+        <U>
+          <T n="default_action">76717</T>
+          <V n="default_action_test" t="enabled">
+            <L n="enabled">
+              <L>
+                <V t="trait">
+                  <U n="trait">
+                    <L n="whitelist_traits">
+                      <T>161625</T>
+                    </L>
+                  </U>
+                </V>
+              </L>
+            </L>
+          </V>
+        </U>
+        <U>
+          <T n="default_action">76759</T>
+          <V n="default_action_test" t="enabled">
+            <L n="enabled">
+              <L>
+                <V t="trait">
+                  <U n="trait">
+                    <L n="whitelist_traits">
+                      <T>161626</T>
+                    </L>
+                  </U>
+                </V>
+              </L>
+            </L>
+          </V>
+        </U>
+        <U>
+          <T n="default_action">75577</T>
+        </U>
+      </L>
+      <T n="leave_work_early">100837</T>
+      <L n="optional_actions">
+        <T>75577</T>
+        <T>99731</T>
+        <T>99743</T>
+        <T>99724</T>
+        <T>99720</T>
+        <T>99739</T>
+        <T>99725</T>
+        <T>99746</T>
+        <T>76717</T>
+        <T>76759</T>
+        <T>76762</T>
+        <T>247613</T>
+      </L>
+    </U>
+  </V>
+  <T n="title_description">0xBC0EC0B8</T>
+  <T n="title">0x82EB0F65</T>
+  <T n="promote_performance_level">100</T>
+  <V n="screen_slam" t="enabled">
+    <V n="enabled" t="literal">
+      <U n="literal">
+        <V n="display_type" t="size_based">
+          <U n="size_based">
+            <E n="screen_slam_size">EXTRA_LARGE</E>
+          </U>
+        </V>
+        <V n="icon" t="enabled">
+          <T n="enabled">2f7d0004:00000000:51b9f5a1618c2fc7</T>
+        </V>
+        <V n="text" t="enabled">
+          <T n="enabled">0xF385AB5C</T>
+        </V>
+        <V n="title" t="enabled">
+          <T n="enabled">0x49C064A6</T>
+        </V>
+      </U>
+    </V>
+  </V>
+</I>
