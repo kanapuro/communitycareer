@@ -1,27 +1,31 @@
-# Community Career for The Sims 4
+# Community Career 1.2
 
-Community Member gives a Sim a job with a one-hour shift every day from 1 to 2 p.m. The base rate is 500 simoleons an hour. I made it for Sims who kept getting assigned jobs even with career progression frozen.
+Created 2/16/2025 · **NEW as of 2/16/2025**<br>
+The Sims 4 · 1.112 era
 
-## History
+Ever notice how your unemployed sims get added to jobs even when you have them flagged as frozen? Add them to the "Community Member" career! They'll only go to work for an hour, get paid up to 500 simoleons, and can spend the rest of their day doing whatever they want!
 
-| Milestone | Date |
-| --- | --- |
-| Community Career 1.2 released | February 16, 2025 |
-| Last recorded support | February 16, 2025 |
-| Source archive rebuilt | December 27, 2026 |
+the shift is from 1 to 2 pm every day, weekends included.
 
-My original mod list marks 1.2 as new that day. The release falls in [The Sims 4 patch series 1.112](https://forums.ea.com/discussions/the-sims-4-mods-and-custom-content-en/re-broken-and-updated-sims-4-mods-and-cc-1-112-jan-14-2025-game-update/9357397). I didn't record the exact game build or a later compatibility check.
+## download
 
-## Build and install
+[kanapuro_communitycareer_1.2.package](original/kanapuro_communitycareer_1.2.package)
 
-Run `python build.py` with Python 3.10 or later. The script uses only the standard library. It writes `build/kanapuro_communitycareer_1.2.package`. Install one copy in your Mods folder and enable custom content. Test on a separate save.
+put the `.package` file in your Sims 4 Mods folder. i haven't checked it on newer patches.
 
-## Editing
+## notes / tou
 
-- Start with `resources/CareerLevel.xml` for pay and scheduling. The career, track, interaction, reward and statistic each have their own XML file.
-- Edit `resources/strings.json` for the four display strings. All 18 language tables in the original share the same English text.
-- Keep the resource IDs in `index.json` stable. The four SimData files are the original binary resources. Edits to paired tuning may require corresponding SimData changes in Sims 4 Studio.
+- please do not repost my mods without credit & consent
+- you are free to share my mod files as long as you ensure they're up to date and safe :3
+- i prefer to be contacted on discord (@kanapuro) if there are any issues with my mods
+- i am not well experienced with modding the sims 4, so updates/fixes may take a little while
+- please don't use my mods alongside illegal or immoral content
 
-This is a reconstruction from the released package. The original editor project is unavailable. All 28 resource keys and decompressed payloads matched the original after rebuilding. Compression can change the package's file hash.
+<details>
+<summary>if you want to edit the mod</summary>
 
-Created by kanapuro. Please ask before reposting and keep the author credit.
+you can change the pay and work hours in [CareerLevel.xml](resources/CareerLevel.xml) and the in-game text in [strings.json](resources/strings.json).
+
+run `python build.py` with Python 3.10 or newer. your edited package goes in `build/`, so the original stays untouched.
+
+</details>
